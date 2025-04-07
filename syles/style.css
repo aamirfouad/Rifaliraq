@@ -1,0 +1,242 @@
+.navbar-brand-logo {
+    position: relative;
+  
+    width: 50px;
+    left: 3px;
+    
+}
+
+.gradient-background {
+    background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+    background-size: 180% 180%;
+    animation: gradient-animation 18s ease infinite;
+  }
+  
+  @keyframes gradient-animation {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  /* Body text: Open Sans */
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Headings: Montserrat */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600; /* You can adjust to 400 or 700 if needed */
+    margin-top: 0;
+    color: #111;
+  }
+  
+  /* Example additional styling */
+  h1 {
+    font-size: 2.5rem;
+  }
+  
+  h2 {
+    font-size: 2rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+  
+
+
+  .textline {
+    display: flex;
+    flex-direction: row;
+   font-size: 2rem;
+   
+  }
+  .textline:before, .textline:after{
+    content: "";
+    flex: 1 1;
+    border-bottom: 1px solid;
+    margin: auto;
+  }
+  .textline:before {
+    margin-right: 10px
+  }
+  .textline:after {
+    margin-left: 10px
+  }
+
+  .contact-wrapper {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.1);
+  }
+
+  .contact-info {
+   
+    padding: 40px;
+    color: white;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+    transition: all 0.3s ease;
+  }
+
+  .contact-item:hover {
+    transform: translateX(10px);
+  }
+
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+  }
+
+  .social-links {
+    margin-top: 30px;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .social-icon {
+    width: 35px;
+    height: 35px;
+    background: rgb(247, 249, 247);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    transition: all 0.3s ease;
+    color: inherit;
+    text-decoration: none;
+    color: #ff4c68;
+  }
+
+  .social-icon:hover {
+    background: rgb(0, 0, 0);
+    color: #ffffff;
+    transform: translateY(-3px);
+  }
+
+  .contact-form {
+    padding: 40px;
+  }
+
+  .form-control {
+    border-radius: 10px;
+    padding: 12px 15px;
+    border: 2px solid #eee;
+    transition: all 0.3s ease;
+  }
+
+  .form-control:focus {
+    border-color: #000000;
+    box-shadow: none;
+  }
+
+  .form-label {
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .btn-submit {
+    background: linear-gradient(135deg, #0062cc, #0096ff);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,98,204,0.3);
+  }
+
+  .work-slider {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    scroll-behavior: smooth; /* Smooth scroll */
+    padding: 10px 0;
+    scrollbar-width: none; /* Hide scrollbar */
+    transition: transform 0.5s ease; /* Smooth transition */
+  }
+  
+  .work-slider::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .work-item {
+    flex: 0 0 calc(33.33% - 20px);  /* Show exactly 3 cards at a time with a 20px gap */
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    cursor: grab;
+  }
+  
+  .work-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  }
+  
+  .work-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .work-caption {
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  /* For smaller screens like mobile */
+  @media (max-width: 768px) {
+    .work-item {
+      flex: 0 0 100%;  /* Show 1 full card at a time for mobile */
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .work-item {
+      width: 80%;
+    }
+  }
+/* Prevent selecting text or dragging images while swiping */
+.work-slider,
+.work-slider * {
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}
+
+.work-item img {
+  pointer-events: none; /* Prevent dragging image */
+}
+  
